@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gauri Adhav | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html 
+        {
+            scroll-behavior: smooth;
+        }
+
+        body
+        {
+            background: #020617;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .bg-animation 
+        {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(circle at top left, #38bdf833, transparent 30%),
+                radial-gradient(circle at bottom right, #9333ea33, transparent 30%);
+            z-index: -1;
+        }
+
+        header 
+        {
+            width: 100%;
+            padding: 20px 10%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: darkmagenta;
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        nav 
+        {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo
+        {
+            font-size: 34px;
+            font-weight: 700;
+            color: white;
+        }
+
+        nav ul 
+        {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a 
+        {
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover 
+        {
+            color: #38bdf8;
+        }
+
+        #themeBtn 
+        {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        section 
+        {
+    
+
+            padding: 100px 10% 40px;
+            animation: fadeUp 1s ease;
+
+        }
+
+        @keyframes fadeUp 
+        {
+            from 
+            {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to 
+            {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero 
+        {
+            min-height: 100vh;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-text h3 
+        {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text h1 
+        {
+            font-size: 70px;
+            color: #38bdf8;
+        }
+
+        .hero-text h2 
+        {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .typing 
+        {
+            color: #38bdf8;
+            font-weight: 600;
+        }
+
+        .hero-text p 
+        {
+            line-height: 1.9;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #cbd5e1;
+        }
+
+        .hero-btn 
+        {
+            padding: 15px 40px;
+            background: #38bdf8;
+            color: black;
+            border: none;
+            border-radius: 40px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.4s;
+            font-weight: 600;
+            margin-right: 15px;
+        }
+
+        .hero-btn:hover 
+        {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px #38bdf8;
+        }
+
+        .hero-image img 
+        {
+            width: 380px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 7px solid white;
+            box-shadow: 0 0 35px #38bdf8;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float 
+        {
+            0% 
+            {
+                transform: translateY(0px);
+            }
+
+            50% 
+            {
+                transform: translateY(-15px);
+            }
+
+            100% 
+            {
+                transform: translateY(0px);
+            }
+        }
+
+        .social-icons 
+        {
+            margin-top: 25px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-icons a 
+        {
+            text-decoration: none;
+            color: white;
+            border: 2px solid #38bdf8;
+            padding: 10px 18px;
+            border-radius: 30px;
+            transition: 0.4s;
+        }
+
+        .social-icons a:hover 
+        {
+            background: #38bdf8;
+            color: black;
+            box-shadow: 0 0 20px #38bdf8;
+        }
+
+        .title 
+        {
+            text-align: center;
+            font-size: 50px;
+            color: #38bdf8;
+            margin-bottom: 60px;
+        }
+
+        .section-line
+       {
+            width: 120px;
+            height: 5px;
+            background: linear-gradient(to right, #38bdf8, #9333ea);
+            margin: 0 auto 25px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px #38bdf8;
+       }
+
+        .about-container 
+        {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .about-container img 
+        {
+            width: 280px;
+            border-radius: 25px;
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+        }
+
+        .about-text p 
+        {
+            line-height: 1.9;
+            margin-bottom: 20px;
+            color: #cbd5e1;
+        }
+
+        .skills-container
+         {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .skill 
+        {
+            background: #0f172a;
+            padding: 25px;
+            border-radius: 20px;
+        }
+
+        .skill h3 
+        {
+            margin-bottom: 15px;
+        }
+
+        .progress 
+        {
+            width: 100%;
+            height: 12px;
+            background: #1e293b;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-bar 
+        {
+            height: 100%;
+            background: #38bdf8;
+        }
+
+        .html 
+        {
+            width: 95%;
+        }
+
+        .css 
+        {
+            width: 90%;
+        }
+
+        .js 
+        {
+            width: 85%;
+        }
+
+        .java 
+        {
+            width: 92%;
+        }
+
+        .mysql
+        {
+            width: 88%;
+        }
+
+        .projects-container 
+        {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card 
+        {
+            background: #0f172a;
+            border-radius: 25px;
+            overflow: hidden;
+            transition: 0.4s;
+            cursor: pointer;
+        }
+
+        .project-card:hover 
+        {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+        }
+
+        .project-card img 
+        {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .project-content 
+        {
+            padding: 25px;
+        }
+
+        .project-content h3 
+        {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .project-content p 
+        {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .contact-box 
+        {
+            max-width: 700px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-box input,
+        .contact-box textarea 
+        {
+            padding: 18px;
+            background: #0f172a;
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 16px;
+        }
+
+        .contact-box button 
+        {
+            padding: 18px;
+            border: none;
+            background: #38bdf8;
+            color: black;
+            border-radius: 15px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .popup 
+        {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .popup-content 
+        {
+            background: #0f172a;
+            padding: 40px;
+            width: 400px;
+            border-radius: 20px;
+            text-align: center;
+        }
+
+        .popup-content span 
+        {
+            float: right;
+            cursor: pointer;
+            font-size: 22px;
+        }
+
+        footer 
+        {
+            text-align: center;
+            padding: 30px;
+            background: darkmagenta;
+            color: white;
+        }
+
+        .light 
+        {
+            background: white;
+            color: black;
+        }
+
+        @media(max-width:900px) 
+        {
+            .hero 
+            {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .about-container 
+            {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul 
+            {
+                display: none;
+            }
+
+            .hero-text h1 
+            {
+                font-size: 50px;
+            }
+
+            .hero-image img 
+            {
+                width: 280px;
+                height: 280px;
+            }
+
+            .social-icons 
+            {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bg-animation"></div>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">Gauri</div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button id="themeBtn"></button>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h3>Hello, It's Me</h3>
+
+            <h1>Gauri Adhav</h1>
+
+            <h2><span class="typing"></span></h2>
+
+            <p>
+                Passionate Java Full Stack Developer creating modern websites,
+                responsive UI and smart web applications using HTML, CSS,
+                JavaScript, Java, JSP, Servlet and MySQL.
+            </p>
+
+            <button class="hero-btn" onclick="scrollToProjects()">
+                View Projects
+            </button>
+
+            <a href="c:\Users\Admin\Downloads\Gauri (1).pdf" download>
+                <button class="hero-btn">
+                    Download Resume
+                </button>
+            </a>
+
+            <div class="social-icons">
+
+               <!-- <a href="#">LeetCode</a> -->
+                <a href="https://leetcode.com/u/9699351145/" target="_blank">
+    LeetCode
+</a>
+
+                <!--<a href="#">LinkedIn</a>  -->
+                <a href="https://www.linkedin.com/in/gauri-adhav-b97a862b2" target="_blank">
+   LinkedIn
+</a>
+
+                <!--<a href="#">GitHub</a> -->
+                <a href="https://github.com/GauriAdhav" target="_blank">
+    GitHub
+</a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="c:\Users\Admin\Downloads\WhatsApp Image 2026-04-18 at 11.35.12 PM.jpeg">
+
+        </div>
+
+    </section>
+
+    <section id="about">
+
+        <h1 class="title">About Me</h1>
+        <div class="section-line"></div>
+
+        <div class="about-container">
+
+            <img src="c:\Users\Admin\Downloads\WhatsApp Image 2026-04-18 at 11.35.12 PM.jpeg">
+
+            <div class="about-text">
+
+                <p>
+                    I am a passionate and creative Java Full Stack Developer
+                    with skills in HTML, CSS, JavaScript, Java, JSP, Servlet and MySQL.
+                    I enjoy designing modern, responsive and user-friendly websites with 
+                    attractive UI and smooth animations.
+                </p>
+
+                <p>
+                    I love learning new technologies and building smart web applications that solve real-world problems. 
+                    I am hardworking, self-motivated and always excited to improve my coding skills and create innovative projects.
+                </p>
+
+                <p>
+                    I am also interested in creating creative UI designs, interactive web pages and modern applications 
+                    with professional layouts. I enjoy working on new ideas and exploring innovative technologies to improve 
+                    my development skills. My aim is to become a successful software developer and build impactful projects 
+                    that make users’ experience better and smarter.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="skills">
+
+        <h1 class="title">My Skills</h1>
+        <div class="section-line"></div>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h3>HTML</h3>
+
+                <div class="progress">
+                    <div class="progress-bar html"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+
+                <div class="progress">
+                    <div class="progress-bar css"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+
+                <div class="progress">
+                    <div class="progress-bar js"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Java</h3>
+
+                <div class="progress">
+                    <div class="progress-bar java"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>MySQL</h3>
+
+                <div class="progress">
+                    <div class="progress-bar mysql"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h1 class="title">My Projects</h1>
+        <div class="section-line"></div>
+
+        <div class="projects-container">
+
+            <div class="project-card" onclick="openPopup()">
+
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="project-content">
+
+                    <h3>Employee Leave Management</h3>
+
+                    <p>
+                        Web application for managing employee leave
+                        requests, approvals and tracking.
+                    </p>
+                    <a href="https://github.com/GauriAdhav" target="_blank">
+        <button class="hero-btn" style="margin-top:10px;">
+            View Code
+        </button>
+    </a>
+
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="project-content">
+
+                    <h3>AI Diet Assistant</h3>
+
+                    <p>
+                        Smart AI based health and diet assistant
+                        system with food suggestions.
+                    </p>
+                    <a href="https://github.com/GauriAdhav" target="_blank">
+        <button class="hero-btn" style="margin-top:10px;">
+            View Code
+        </button>
+    </a>
+
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop">
+
+                <div class="project-content">
+
+                    <h3>Creative Portfolio Website</h3>
+
+                    <p>
+                        Modern responsive portfolio website with
+                        animation effects and modern UI.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contact">
+
+        <h1 class="title">Contact Me</h1>
+        <div class="section-line"></div>
+
+        <div class="contact-box">
+
+            <input type="text" placeholder="Enter Your Name">
+
+            <input type="email" placeholder="Enter Your Email">
+
+            <textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+            <button onclick="showMessage()">
+                Send Message
+            </button>
+
+        </div>
+
+    </section>
+
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <span onclick="closePopup()">X</span>
+
+            <h2>Employee Leave Management</h2>
+
+            <br>
+
+            <p>
+                Complete Leave Management System using
+                Java, JSP, Servlet and MySQL Database.
+            </p>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>
+            © 2026 Gauri Adhav | Java Full Stack Developer
+        </p>
+
+    </footer>
+
+    <script>
+
+        const text = "Java Full Stack Developer";
+
+        let index = 0;
+
+        function typeEffect() 
+        {
+            document.querySelector(".typing").innerHTML =
+                text.slice(0, index);
+
+            index++;
+
+            if (index <= text.length) 
+            {
+                setTimeout(typeEffect, 120);
+            }
+        }
+
+        typeEffect();
+
+        function scrollToProjects() 
+        {
+            document.getElementById('projects')
+                .scrollIntoView({
+                    behavior: 'smooth'
+                });
+        }
+
+        function showMessage()
+        {
+            alert("Thank You! Message Sent Successfully.");
+        }
+
+        function openPopup() 
+        {
+            document.getElementById("popup").style.display = "flex";
+        }
+
+        function closePopup() 
+        {
+            document.getElementById("popup").style.display = "none";
+        }
+
+        document.getElementById("themeBtn")
+            .onclick = function () 
+            {
+                document.body.classList.toggle("light");
+            }
+
+    </script>
+
+</body>
+
+</html>
